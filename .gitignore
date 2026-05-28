@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# PyCharm
+.idea/
+
+# Jupyter (pro jistotu)
+.ipynb_checkpoints/
+
+# Data a modely (nechceš commitovat velké soubory)
+*.txt
+*.csv
+data/
+models/
+saved_models/
+
+# Výstupy (grafy commituj ručně až budou finální)
+*.png
+*.jpg
+
+# macOS
+.DS_Store
